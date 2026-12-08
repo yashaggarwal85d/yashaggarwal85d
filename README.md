@@ -18,6 +18,7 @@ I write in more languages than I can count on my fingers, and I'm always learnin
 
 | # | Date | Project | Issue | Pull request | Status |
 |---|---|---|---|---|---|
+| 34 | 2026-12-08 | Rust | [#166652](https://github.com/rust-lang/rust/issues/166652) `unused_variables` warns on a binding used only as `..base`, and its `_` fix breaks the build | [#167254](https://github.com/rust-lang/rust/pull/167254) Treat struct update bases as used in the liveness lint | Open |
 | 33 | 2026-11-10 | LLVM | [#233301](https://github.com/llvm/llvm-project/issues/233301) clang-format `UseBreakAfter` crashes on a semicolon in an inactive initializer branch | [#240744](https://github.com/llvm/llvm-project/pull/240744) [clang-format] Fix a crash in UseBreakAfter on an unmatched brace | Merged (2026-11-16) |
 | 32 | 2026-10-27 | dbt | [#16871](https://github.com/dbt-labs/dbt/issues/16871) Parse-columns cache read can loop forever after a read error | [#16910](https://github.com/dbt-labs/dbt/pull/16910) Stop retrying a failed parquet batch forever and write epoch files atomically | Open |
 | 31 | 2026-10-27 | Rust | [#164809](https://github.com/rust-lang/rust/issues/164809) Array elements that may have been moved out with an array pattern are dropped in the wrong order | [#165037](https://github.com/rust-lang/rust/pull/165037) Drop array elements in order after a partial move | Merged (2026-11-07) |
