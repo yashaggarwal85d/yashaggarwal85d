@@ -16,9 +16,13 @@ I write in more languages than I can count on my fingers, and I'm always learnin
 
 ## Open source contributions
 
+<details>
+<summary>Show all contributions</summary>
+
 | # | Date | Project | Issue | Pull request | Status |
 |---|---|---|---|---|---|
-| 35 | 2026-12-11 | Rust | [#167233](https://github.com/rust-lang/rust/issues/167233) `Arc::into_inner` leaks the allocator when it returns `None` | [#167427](https://github.com/rust-lang/rust/pull/167427) Drop the allocator in Arc::into_inner when other strong refs remain | Open (changes addressed, awaiting re-review) |
+| 36 | 2026-12-12 | Rust | [#167353](https://github.com/rust-lang/rust/issues/167353) Vectored socket writes raise SIGPIPE because they skip `MSG_NOSIGNAL` | [#167476](https://github.com/rust-lang/rust/pull/167476) Use MSG_NOSIGNAL for vectored socket writes on unix | Open |
+| 35 | 2026-12-11 | Rust | [#167233](https://github.com/rust-lang/rust/issues/167233) `Arc::into_inner` leaks the allocator when it returns `None` | [#167427](https://github.com/rust-lang/rust/pull/167427) Drop the allocator in Arc::into_inner when other strong refs remain | Merged (2026-12-12) |
 | 34 | 2026-12-08 | Rust | [#166652](https://github.com/rust-lang/rust/issues/166652) `unused_variables` warns on a binding used only as `..base`, and its `_` fix breaks the build | [#167254](https://github.com/rust-lang/rust/pull/167254) Treat struct update bases as used in the liveness lint | Open |
 | 33 | 2026-11-10 | LLVM | [#233301](https://github.com/llvm/llvm-project/issues/233301) clang-format `UseBreakAfter` crashes on a semicolon in an inactive initializer branch | [#240744](https://github.com/llvm/llvm-project/pull/240744) [clang-format] Fix a crash in UseBreakAfter on an unmatched brace | Merged (2026-11-16) |
 | 32 | 2026-10-27 | dbt | [#16871](https://github.com/dbt-labs/dbt/issues/16871) Parse-columns cache read can loop forever after a read error | [#16910](https://github.com/dbt-labs/dbt/pull/16910) Stop retrying a failed parquet batch forever and write epoch files atomically | Open |
@@ -53,3 +57,5 @@ I write in more languages than I can count on my fingers, and I'm always learnin
 | 3 | 2026-10-21 | RisingWave | [#27451](https://github.com/risingwavelabs/risingwave/issues/27451) Incorrect NULL row in streaming MV after GROUP BY | [#27594](https://github.com/risingwavelabs/risingwave/pull/27594) fix(optimizer): keep at least one group key in AggGroupBySimplifyRule | Merged (2026-10-26) |
 | 2 | 2026-10-21 | DataFusion | [#26285](https://github.com/apache/datafusion/issues/26285) Correlated `EXISTS` on a `CASE`/`UNION ALL` column fails | [#26558](https://github.com/apache/datafusion/pull/26558) fix: coerce correlated subqueries against the outer column's coerced type | Closed |
 | 1 | 2026-10-21 | DataFusion | [#26549](https://github.com/apache/datafusion/issues/26549) Security audit CI failing (RUSTSEC-2026-0382/0383) | [#26550](https://github.com/apache/datafusion/pull/26550) chore(deps): bump rustls-webpki and webpki-root-certs | Merged (2026-10-22) |
+
+</details>
